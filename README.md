@@ -12,7 +12,7 @@
 | [**Aliasfill**](https://github.com/PierreEbele/Aliasfill) | Extension Firefox et Chrome qui remplit les formulaires d'inscription avec une identité fictive et une adresse jetable | JavaScript, WebExtensions |
 | [**throwaway-mail**](https://github.com/PierreEbele/throwaway-mail) | Adresses e-mail jetables à héberger soi-même : codes de vérification repérés, interface web, API et SDK | TypeScript, Cloudflare Workers |
 | [**sparebox**](https://github.com/PierreEbele/sparebox) | Prête la puissance de votre PC aux agents de code de votre serveur, dans des boîtes fermées et sans réseau | Go |
-| [**ameliorer.cv**](https://ameliorer.cv) | Note un CV sur 20 et donne les 3 choses à corriger en premier (code non public) | |
+| [**ameliorer.cv**](https://ameliorer.cv/?src=github) | Note un CV sur 20 et donne les 3 choses à corriger en premier (code non public) | |
 
 #### 🛠️ Outils
 `JavaScript` `TypeScript` `Go` `Node.js` `Cloudflare Workers` `Docker` `Git` `Linux`
